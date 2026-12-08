@@ -1,0 +1,25 @@
+{
+  "name": "mcp-research-topic-institutions-authors",
+  "version": "1.0.3",
+  "description": "MCP server for Research Topic Institutions and Authors. Turn a research topic into ranked institutions and authors from OpenAlex, with newest papers. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-research-topic-institutions-authors": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-research-topic-institutions-authors"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
