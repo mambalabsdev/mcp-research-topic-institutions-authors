@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Research Topic Institutions and Authors actor on Apify. Turn a research topic into ranked institutions and authors from OpenAlex.
 
+![Research Topic Institutions and Authors output sample](docs/screenshots/research-topic-institutions-authors.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
