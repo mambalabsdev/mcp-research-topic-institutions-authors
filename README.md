@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Research Topic Institutions and Authors actor o
 
 ## What it does
 
-Give a research topic as a keyword or OpenAlex topic ID. The actor groups matching OpenAlex works and returns one row per institution or author, ranked by works on the topic, with ROR, ORCID, total works, citations, h-index, and newest papers on the topic. It returns only what OpenAlex publishes, and no email or phone. A free OpenAlex key from the buyer is optional and gives that buyer a larger daily budget.
+Give a research topic as a keyword or OpenAlex topic ID. The actor groups matching OpenAlex works and returns one row per institution or author, ranked by works on the topic, with its share of the topic, ROR, ORCID, total works, citations, h-index, i10 index, two year mean citedness, and newest papers on the topic. It returns only what OpenAlex publishes, and no email or phone. A free OpenAlex key from the buyer is optional and gives that buyer a larger daily budget.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

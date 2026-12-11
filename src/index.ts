@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Find top institutions and authors on a research topic",
     description:
-      "Give a research topic as a keyword or OpenAlex topic ID. Returns one ranked row per institution or author with the most works on it, with ROR, ORCID, total works, citations, h-index, and newest papers on the topic. Data comes from OpenAlex. Pay per event on Apify: 0.006 USD per row.",
+      "Give a research topic as a keyword or OpenAlex topic ID. Returns one ranked row per institution or author with the most works on it, with its share of the topic, ROR, ORCID, total works, citations, h-index, i10 index, two year mean citedness, and newest papers on the topic. Data comes from OpenAlex. Pay per event on Apify: 0.006 USD per row.",
     annotations: {
       title: "Find top institutions and authors on a research topic",
       readOnlyHint: false,
